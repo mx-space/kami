@@ -98,7 +98,7 @@
     "zustand": "^4.5.7"
   },
   "devDependencies": {
-    "@next/bundle-analyzer": "15.5.28",
+    "@next/bundle-analyzer": "15.5.31",
     "@sentry/webpack-plugin": "5.4.1",
     "@trivago/prettier-plugin-sort-imports": "6.0.2",
     "@types/inflection": "2.0.0",
