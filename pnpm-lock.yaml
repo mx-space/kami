@@ -6,7 +6,7 @@ settings:
 
 overrides:
   react-use: 17.6.1
-  '@types/react': 17.0.93
+  '@types/react': 17.0.95
 
 importers:
 
@@ -65,7 +65,7 @@ importers:
         version: 15.5.29(@babel/core@7.29.0)(@opentelemetry/api@1.9.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       next-intl:
         specifier: ^4.14.9
-        version: 4.14.9(@types/react@17.0.93)(next@15.5.29(@babel/core@7.29.0)(@opentelemetry/api@1.9.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+        version: 4.14.9(@types/react@17.0.95)(next@15.5.29(@babel/core@7.29.0)(@opentelemetry/api@1.9.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
       next-seo:
         specifier: 6.8.0
         version: 6.8.0(next@15.5.29(@babel/core@7.29.0)(@opentelemetry/api@1.9.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -125,7 +125,7 @@ importers:
         version: 1.0.16
       zustand:
         specifier: ^4.5.7
-        version: 4.5.7(@types/react@17.0.93)(immer@10.2.0)(react@18.3.1)
+        version: 4.5.7(@types/react@17.0.95)(immer@10.2.0)(react@18.3.1)
     devDependencies:
       '@next/bundle-analyzer':
         specifier: 15.5.31
@@ -155,14 +155,14 @@ importers:
         specifier: 0.5.9
         version: 0.5.9
       '@types/react':
-        specifier: 17.0.93
-        version: 17.0.93
+        specifier: 17.0.95
+        version: 17.0.95
       '@types/react-color':
         specifier: 3.0.13
-        version: 3.0.13(@types/react@17.0.93)
+        version: 3.0.13(@types/react@17.0.95)
       '@types/react-dom':
         specifier: 18.3.7
-        version: 18.3.7(@types/react@17.0.93)
+        version: 18.3.7(@types/react@17.0.95)
       '@types/remove-markdown':
         specifier: 0.3.4
         version: 0.3.4
@@ -1687,15 +1687,15 @@ packages:
   '@types/react-color@3.0.13':
     resolution: {integrity: sha512-2c/9FZ4ixC5T3JzN0LP5Cke2Mf0MKOP2Eh0NPDPWmuVH3NjPyhEjqNMQpN1Phr5m74egAy+p2lYNAFrX1z9Yrg==}
     peerDependencies:
-      '@types/react': 17.0.93
+      '@types/react': 17.0.95
 
   '@types/react-dom@18.3.7':
     resolution: {integrity: sha512-MEe3UeoENYVFXzoXEWsvcpg6ZvlrFNlOQ7EOsvhI3CfAXwzPfO8Qwuxd40nepsYKqyyVQnTdEfv68q91yLcKrQ==}
     peerDependencies:
-      '@types/react': 17.0.93
+      '@types/react': 17.0.95
 
-  '@types/react@17.0.93':
-    resolution: {integrity: sha512-KM4Ty/ZTLZupiYxZVAlP+InNJS3De6uBMdq0ePa6/04+eG9Y7ftnWfst1xTLQ5rwAhgHwQ4momt/O4KepdGBTw==}
+  '@types/react@17.0.95':
+    resolution: {integrity: sha512-En4TQ6MYrHTxaaSg+T9Bn0pUvkff2jDVDqgabZNhNDSZm3qlNBJNUTjiUOK+LqR6j00c/OdXqWcPp4RIYKHKtg==}
 
   '@types/reactcss@1.2.6':
     resolution: {integrity: sha512-qaIzpCuXNWomGR1Xq8SCFTtF4v8V27Y6f+b9+bzHiv087MylI/nTCqqdChNeWS7tslgROmYB7yeiruWX7WnqNg==}
@@ -3349,7 +3349,7 @@ packages:
   next-intl@4.14.9:
     resolution: {integrity: sha512-uauRtUC+TrYNA1OL/QcwL9irndLrI9jK3Wdaa9W0B5AeKh9cqVdNeT0IWgLnhBqBRrVwppVdI0M+C1+JdGPQ3w==}
     peerDependencies:
-      '@types/react': 17.0.93
+      '@types/react': 17.0.95
       next: ^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || >=19.0.0-rc <19.0.0 || ^19.0.0
     peerDependenciesMeta:
@@ -4294,7 +4294,7 @@ packages:
   use-intl@4.14.9:
     resolution: {integrity: sha512-37ktvdCCz+6JY2VFPl/GV69Ds4ahiUT2c2xEZZRZYxdgGLxFsUbdxzjQVRm3YMIOUU0VPs6zvlifb4Yjk4IxIg==}
     peerDependencies:
-      '@types/react': 17.0.93
+      '@types/react': 17.0.95
       react: ^17.0.0 || ^18.0.0 || >=19.0.0-rc <19.0.0 || ^19.0.0
     peerDependenciesMeta:
       '@types/react':
@@ -4455,7 +4455,7 @@ packages:
     resolution: {integrity: sha512-CHOUy7mu3lbD6o6LJLfllpjkzhHXSBlX8B9+qPddUsIfeF5S/UZ5q0kmCsnRqT1UHFQZchNFDDzMbQsuesHWlw==}
     engines: {node: '>=12.7.0'}
     peerDependencies:
-      '@types/react': 17.0.93
+      '@types/react': 17.0.95
       immer: '>=9.0.6'
       react: '>=16.8'
     peerDependenciesMeta:
@@ -5784,16 +5784,16 @@ snapshots:
 
   '@types/randomcolor@0.5.9': {}
 
-  '@types/react-color@3.0.13(@types/react@17.0.93)':
+  '@types/react-color@3.0.13(@types/react@17.0.95)':
     dependencies:
-      '@types/react': 17.0.93
+      '@types/react': 17.0.95
       '@types/reactcss': 1.2.6
 
-  '@types/react-dom@18.3.7(@types/react@17.0.93)':
+  '@types/react-dom@18.3.7(@types/react@17.0.95)':
     dependencies:
-      '@types/react': 17.0.93
+      '@types/react': 17.0.95
 
-  '@types/react@17.0.93':
+  '@types/react@17.0.95':
     dependencies:
       '@types/prop-types': 15.7.5
       '@types/scheduler': 0.16.2
@@ -5801,7 +5801,7 @@ snapshots:
 
   '@types/reactcss@1.2.6':
     dependencies:
-      '@types/react': 17.0.93
+      '@types/react': 17.0.95
 
   '@types/remove-markdown@0.3.4': {}
 
@@ -7612,7 +7612,7 @@ snapshots:
 
   next-intl-swc-plugin-extractor@4.14.9: {}
 
-  next-intl@4.14.9(@types/react@17.0.93)(next@15.5.29(@babel/core@7.29.0)(@opentelemetry/api@1.9.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1):
+  next-intl@4.14.9(@types/react@17.0.95)(next@15.5.29(@babel/core@7.29.0)(@opentelemetry/api@1.9.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1):
     dependencies:
       '@eloqnt/config': 0.1.1
       '@eloqnt/format-json': 0.1.0
@@ -7625,9 +7625,9 @@ snapshots:
       next: 15.5.29(@babel/core@7.29.0)(@opentelemetry/api@1.9.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       next-intl-swc-plugin-extractor: 4.14.9
       react: 18.3.1
-      use-intl: 4.14.9(@types/react@17.0.93)(react@18.3.1)
+      use-intl: 4.14.9(@types/react@17.0.95)(react@18.3.1)
     optionalDependencies:
-      '@types/react': 17.0.93
+      '@types/react': 17.0.95
     transitivePeerDependencies:
       - '@swc/helpers'
 
@@ -8765,7 +8765,7 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  use-intl@4.14.9(@types/react@17.0.93)(react@18.3.1):
+  use-intl@4.14.9(@types/react@17.0.95)(react@18.3.1):
     dependencies:
       '@formatjs/fast-memoize': 3.1.1
       '@schummar/icu-type-parser': 1.21.5
@@ -8773,7 +8773,7 @@ snapshots:
       intl-messageformat: 11.2.0
       react: 18.3.1
     optionalDependencies:
-      '@types/react': 17.0.93
+      '@types/react': 17.0.95
 
   use-sync-external-store@1.6.0(react@18.3.1):
     dependencies:
@@ -8958,11 +8958,11 @@ snapshots:
 
   zod@4.3.6: {}
 
-  zustand@4.5.7(@types/react@17.0.93)(immer@10.2.0)(react@18.3.1):
+  zustand@4.5.7(@types/react@17.0.95)(immer@10.2.0)(react@18.3.1):
     dependencies:
       use-sync-external-store: 1.6.0(react@18.3.1)
     optionalDependencies:
-      '@types/react': 17.0.93
+      '@types/react': 17.0.95
       immer: 10.2.0
       react: 18.3.1
 
