@@ -145,7 +145,7 @@
   },
   "resolutions": {
     "react-use": "17.6.1",
-    "@types/react": "17.0.93"
+    "@types/react": "17.0.95"
   },
   "nextBundleAnalysis": {
     "budget": 358400,
