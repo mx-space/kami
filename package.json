@@ -72,7 +72,7 @@
     "lodash-es": "4.18.1",
     "markdown-escape": "2.0.0",
     "markdown-to-jsx": "npm:@innei/markdown-to-jsx@7.4.5-fork.4",
-    "medium-zoom": "1.1.0",
+    "medium-zoom": "1.1.2",
     "mermaid": "11.17.2",
     "next": "15.5.29",
     "next-intl": "^4.14.9",
